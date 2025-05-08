@@ -37,4 +37,10 @@ työkalut,jotka asennetaa samalla. Muita ominaisuuksia ei valita näiden lisäks
 ![rolesettings](https://github.com/user-attachments/assets/69c83107-33bf-4e49-b652-4d7114ff7ac4)
 
 _Palvelin voidaan käynnistää automaattisesti uudelleen roolin lisäyksen jälkeen (1). Tehdyt asetukset 
-saadaan tallennettua XML-muotoon._
+saadaan tallennettua XML-muotoon(2)._
+
+#Hakemistopalvelujen asetukset
+Roolin lisäyksen jälkeen käynnistetään uudelleen
+
+![deployment choices](https://github.com/user-attachments/assets/c1f118ca-22bb-4abc-8c74-fce0c202efad)
+
