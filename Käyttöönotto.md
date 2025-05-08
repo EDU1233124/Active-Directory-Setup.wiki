@@ -16,3 +16,5 @@ Ensimmäisessä vaiheessa vaihdetaan tietokoneen nimi ja IP-osoite
 
 ![computer settings](https://github.com/user-attachments/assets/aff2ac43-6a49-4fdc-859b-a79d80074699)
 
+_Tietokoneen nimi(1) ja IP-osoite(2) sekä aikavyöhyke(3) on muunnettava Ennen AD-roolin lisäystä.
+Tarvittaessa muutetaan sallittujen selainsivustojen asetusta(5) ja etäkäyttöasetuksia(5)_
