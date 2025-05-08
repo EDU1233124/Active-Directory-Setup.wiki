@@ -18,3 +18,13 @@ Ensimmäisessä vaiheessa vaihdetaan tietokoneen nimi ja IP-osoite
 
 _Tietokoneen nimi(1) ja IP-osoite(2) sekä aikavyöhyke(3) on muunnettava Ennen AD-roolin lisäystä.
 Tarvittaessa muutetaan sallittujen selainsivustojen asetusta(5) ja etäkäyttöasetuksia(5)_
+
+seuraavassa kuvassa on päivitetyt asetukset, jotka toimivat luokan A253 HyperV-ympäristössä
+
+![image](https://github.com/user-attachments/assets/b05db2a7-f8f0-48c4-833e-2596a80c6d78)
+
+##Hakemistopalvelinroolin lisäys
+ActiveDirectory-rooli lisätään koneen nimi ja IP-asetusmuutosten jälkeen. Roolin lisäksi ei valita muita 
+rooleja tai ominaisuuksia , joita ohjelma ei valitse automaattisesti. AD-roolin lisäyksen jälkeen voi 
+valita asennettavaksi useampia rooleja samalla kertaa.
+
