@@ -87,3 +87,5 @@ tämän organisaation DNS-palvelimet löytyvät. Verkkotyypi ìntra` ja `local`o
 
 Tehdyt asetukset kannattaa tallentaa, jolloin uudelleenasennus voidaan suorittaa Powershel-skriptin avulla:
 
+skripti tallnetuu väliaikaistiedostona, jonka nimi pitää muuttaa ja 
+
