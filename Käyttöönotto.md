@@ -64,7 +64,17 @@ kkostuvat **toimialueista(domain)**. Suurella yrityksellä saattaa olla useita t
 firma.com on metsä, jossa on toimialueena emea.firma.com, apac.firma.com ja natam.firma.com. Tarvittaessa
 toimialue voidaan myös muodostaa pienemmistä osista, esim. finland.emea.firma.com. pienemmissä ja keskisuurissa yrityksissä toimialue ja metsä ovat samoja
 
-![deployment choices](https://github.com/user-attachments/assets/08d5ee18-b29d-4d28-95f6-4014ac4860e3)
+![forest settings](https://github.com/user-attachments/assets/e3006177-87d2-4c96-9d88-dac93c65164a)
+
 
 _Kuvassa luodaan uusi metsä ja samalla toimialue `firma.intra´. toimialuepääte
-`intra´
+`intra´ on tarkoitettu ainoastaan organisaation sisäiseen liikenteeseen._
+
+kun luodaan ensimmäinen hakemisto palvelin, samalla asennetaan DNS-palvelin ja koneesta tulee metsää 
+hallitseva hakemisto palvelin **Global Catalog Server(GS)**
+
+![forest settings](https://github.com/user-attachments/assets/e3006177-87d2-4c96-9d88-dac93c65164a)
+
+_Asetuksissa määritellään kuinak vanhoja Windows Server -versiota voi käyttää metsässä tai toimialueessa
+(1), asennetaanko  DNS-palvelin ja mikä on hakemisto palvelimen tietojen palautussalasana(3)- Termi RODC
+viittaa palvelimeen, jossa on tarvittavat tiedot, mutta jonka tieotoja ei voi suoraan päivittää ,vaan se saa tietonsa  toiselta palvelimelta.
