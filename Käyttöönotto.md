@@ -44,3 +44,17 @@ Roolin lisäyksen jälkeen käynnistetään uudelleen
 
 ![deployment choices](https://github.com/user-attachments/assets/c1f118ca-22bb-4abc-8c74-fce0c202efad)
 
+![rolesettings](https://github.com/user-attachments/assets/84949ad1-4340-49d6-a7e6-f709f600d490)
+
+
+_Ohjelman voi käynnistää roolien lisäys -dialogista (1) tai jos se on suljettu ilmoituksista (2)._
+
+Konfigurointiohjelma tarjoaa mahdollisuuden kokonaan uuden AD-järjestelmän luomiseen tai uuden
+hakemisto palvelimen  lisäämiseen olemassa olevaan järjestelmään
+
+
+![deployment choices](https://github.com/user-attachments/assets/0f963686-1abf-4090-bb42-015b3bb3a72b)
+
+_Ensin valitaan ollaanko lisäämässä palvelinta olemassa olevaan järjestelmään vai luodaanko uusi
+järjestelmä  (forest)(1) . Jos täydennetään olemassa olevaa järjestelmää annetaan toimialueen tai metsän 
+nimi sekä käyttäjätunnus
