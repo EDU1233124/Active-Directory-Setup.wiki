@@ -85,3 +85,5 @@ delegoinnissa kerrottaisiin com-päätteistä vastaavalle internetin DNS-palveli
 tämän organisaation DNS-palvelimet löytyvät. Verkkotyypi ìntra` ja `local`on erityisesti tarkoitettu verkoille 
 , joiden koneiden ei haluta missään tilanteessa näkyvän internetissä.
 
+Tehdyt asetukset kannattaa tallentaa, jolloin uudelleenasennus voidaan suorittaa Powershel-skriptin avulla:
+
