@@ -57,4 +57,14 @@ hakemisto palvelimen  lisäämiseen olemassa olevaan järjestelmään
 
 _Ensin valitaan ollaanko lisäämässä palvelinta olemassa olevaan järjestelmään vai luodaanko uusi
 järjestelmä  (forest)(1) . Jos täydennetään olemassa olevaa järjestelmää annetaan toimialueen tai metsän 
-nimi sekä käyttäjätunnus
+nimi sekä käyttäjätunnus, joilla on oikeudet lisäämiseen (3)._
+
+Kun luodaan kokonaisuudessaan uusi järjestelmä  luodaan hakemisto puiden **metsä (forest)).** Hakemistopuut
+kkostuvat **toimialueista(domain)**. Suurella yrityksellä saattaa olla useita toimialueita. Esim. 
+firma.com on metsä, jossa on toimialueena emea.firma.com, apac.firma.com ja natam.firma.com. Tarvittaessa
+toimialue voidaan myös muodostaa pienemmistä osista, esim. finland.emea.firma.com. pienemmissä ja keskisuurissa yrityksissä toimialue ja metsä ovat samoja
+
+![deployment choices](https://github.com/user-attachments/assets/08d5ee18-b29d-4d28-95f6-4014ac4860e3)
+
+_Kuvassa luodaan uusi metsä ja samalla toimialue `firma.intra´. toimialuepääte
+`intra´
