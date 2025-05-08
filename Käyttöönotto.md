@@ -77,4 +77,11 @@ hallitseva hakemisto palvelin **Global Catalog Server(GS)**
 
 _Asetuksissa määritellään kuinak vanhoja Windows Server -versiota voi käyttää metsässä tai toimialueessa
 (1), asennetaanko  DNS-palvelin ja mikä on hakemisto palvelimen tietojen palautussalasana(3)- Termi RODC
-viittaa palvelimeen, jossa on tarvittavat tiedot, mutta jonka tieotoja ei voi suoraan päivittää ,vaan se saa tietonsa  toiselta palvelimelta.
+viittaa palvelimeen, jossa on tarvittavat tiedot, mutta jonka tieotoja ei voi suoraan päivittää ,vaan se saa tietonsa  toiselta palvelimelta._
+
+Koska toimialueen ja metsän verkkotyypin on `intra´, sitä ei löydy internetin DNS-hierarkiasta. Tästä 
+syystä saadaan varoitus siitä ettei ns. DNS-delegointi voida tehdä. Jos tyyppi olisi esim, `com`
+delegoinnissa kerrottaisiin com-päätteistä vastaavalle internetin DNS-palvelimelle, mistäö IP-osoiteista
+tämän organisaation DNS-palvelimet löytyvät. Verkkotyypi ìntra` ja `local`on erityisesti tarkoitettu verkoille 
+, joiden koneiden ei haluta missään tilanteessa näkyvän internetissä.
+
