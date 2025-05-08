@@ -35,3 +35,6 @@ kun rooli on valittu, ohjelma avaa automaattisesti ikkunan, joissa on listattu A
 työkalut,jotka asennetaa samalla. Muita ominaisuuksia ei valita näiden lisäksi
 
 ![rolesettings](https://github.com/user-attachments/assets/69c83107-33bf-4e49-b652-4d7114ff7ac4)
+
+_Palvelin voidaan käynnistää automaattisesti uudelleen roolin lisäyksen jälkeen (1). Tehdyt asetukset 
+saadaan tallennettua XML-muotoon._
