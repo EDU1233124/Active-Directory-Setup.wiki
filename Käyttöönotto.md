@@ -28,3 +28,8 @@ ActiveDirectory-rooli lisätään koneen nimi ja IP-asetusmuutosten jälkeen. Ro
 rooleja tai ominaisuuksia , joita ohjelma ei valitse automaattisesti. AD-roolin lisäyksen jälkeen voi 
 valita asennettavaksi useampia rooleja samalla kertaa.
 
+
+![ad roolit](https://github.com/user-attachments/assets/31dfe768-0cff-4154-b353-82821f6f8937)
+
+kun rooli on valittu, ohjelma avaa automaattisesti ikkunan, joissa on listattu AD:n hallintaa liittyvät
+työkalut,jotka asennetaa samalla. Muita ominaisuuksia ei valita näiden lisäksi
