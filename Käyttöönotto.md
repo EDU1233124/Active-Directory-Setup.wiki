@@ -33,3 +33,5 @@ valita asennettavaksi useampia rooleja samalla kertaa.
 
 kun rooli on valittu, ohjelma avaa automaattisesti ikkunan, joissa on listattu AD:n hallintaa liittyvät
 työkalut,jotka asennetaa samalla. Muita ominaisuuksia ei valita näiden lisäksi
+
+![rolesettings](https://github.com/user-attachments/assets/69c83107-33bf-4e49-b652-4d7114ff7ac4)
